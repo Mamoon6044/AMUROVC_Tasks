@@ -1,0 +1,6 @@
+opencv-contrib-python
+simplejpeg
+imagezmq
+pygame
+scipy
+numpy
